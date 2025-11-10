@@ -7,10 +7,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <math.h>
-/* Faça um programa que leia um valor inteiro entre 1 e 12, inclusive. Correspondente a este valor,
-deve ser apresentado como resposta o mês do ano por extenso, em português (sem acentuação
-e caracteres especiais), com a primeira letra maiúscula.
-Exemplo: se o usuário digitar 10, o programa deve exibir: Outubro */
+/* contagem de 0 a 9 */
 
 int main()
 {
